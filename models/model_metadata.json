@@ -1,0 +1,208 @@
+{
+  "model_type": "RandomForestClassifier",
+  "trained_at": "2026-11-29 08:50:40 UTC",
+  "dataset_source": "Synthetic NSL-KDD-Inspired Benchmark Dataset",
+  "total_samples": 6000,
+  "train_samples": 4800,
+  "test_samples": 1200,
+  "test_size": 0.2,
+  "classes": [
+    "Brute Force",
+    "DDoS",
+    "DoS",
+    "Normal",
+    "Port Scanning",
+    "Probe"
+  ],
+  "n_estimators": 150,
+  "max_depth": 18,
+  "metrics": {
+    "accuracy": 0.9992,
+    "precision_weighted": 0.9992,
+    "recall_weighted": 0.9992,
+    "f1_weighted": 0.9992,
+    "precision_macro": 0.999,
+    "recall_macro": 0.9991,
+    "f1_macro": 0.999,
+    "train_accuracy": 0.9998
+  },
+  "confusion_matrix": [
+    [
+      120,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      160,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      179,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      480,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      140,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      120
+    ]
+  ],
+  "classification_report": {
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "DDoS": {
+      "precision": 0.9937888198757764,
+      "recall": 1.0,
+      "f1-score": 0.9968847352024922,
+      "support": 160.0
+    },
+    "DoS": {
+      "precision": 1.0,
+      "recall": 0.9944444444444445,
+      "f1-score": 0.9972144846796658,
+      "support": 180.0
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 480.0
+    },
+    "Port Scanning": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 140.0
+    },
+    "Probe": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "accuracy": 0.9991666666666666,
+    "macro avg": {
+      "precision": 0.9989648033126294,
+      "recall": 0.9990740740740741,
+      "f1-score": 0.9990165366470264,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 0.9991718426501035,
+      "recall": 0.9991666666666666,
+      "f1-score": 0.9991668040622822,
+      "support": 1200.0
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "failed_logins",
+      "importance": 0.11697
+    },
+    {
+      "feature": "srv_count",
+      "importance": 0.10718
+    },
+    {
+      "feature": "dst_bytes",
+      "importance": 0.10559
+    },
+    {
+      "feature": "dst_host_srv_count",
+      "importance": 0.08646
+    },
+    {
+      "feature": "dst_host_diff_srv_rate",
+      "importance": 0.07234
+    },
+    {
+      "feature": "count",
+      "importance": 0.06827
+    },
+    {
+      "feature": "src_bytes",
+      "importance": 0.06631
+    },
+    {
+      "feature": "dst_host_count",
+      "importance": 0.0641
+    },
+    {
+      "feature": "dst_host_same_srv_rate",
+      "importance": 0.05874
+    },
+    {
+      "feature": "same_srv_rate",
+      "importance": 0.05788
+    },
+    {
+      "feature": "diff_srv_rate",
+      "importance": 0.05621
+    },
+    {
+      "feature": "rerror_rate",
+      "importance": 0.03516
+    },
+    {
+      "feature": "serror_rate",
+      "importance": 0.03452
+    },
+    {
+      "feature": "duration",
+      "importance": 0.02085
+    },
+    {
+      "feature": "flag",
+      "importance": 0.01718
+    },
+    {
+      "feature": "service",
+      "importance": 0.01598
+    },
+    {
+      "feature": "protocol_type",
+      "importance": 0.01165
+    },
+    {
+      "feature": "logged_in",
+      "importance": 0.00394
+    },
+    {
+      "feature": "num_compromised",
+      "importance": 0.00065
+    }
+  ]
+}
